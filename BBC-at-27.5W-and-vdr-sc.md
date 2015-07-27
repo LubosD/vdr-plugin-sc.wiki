@@ -1,5 +1,3 @@
-# BBC at 27.5W and vdr-sc
-
 The patch in this repository allows you to use vdr-sc in conjunction with the BBC transponder at 27.5W.
 
 ## Why is this needed?
