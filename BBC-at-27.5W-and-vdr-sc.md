@@ -5,7 +5,7 @@ The patch in this repository allows you to use vdr-sc in conjunction with the BB
 In order to make it harder to receive this transponder, the Program Map Tables (PMTs) broadcast on this transponder are either missing, encrypted or lack CAID information. This is non-standard behavior, which complicates a few things:
 
 * scan-s2 is unable to list the channels on this transponder.
-* vdr-sc doesn't detect valid encryption system and hence refuses to decrypt any channels.
+* vdr-sc doesn't detect a valid encryption system and hence refuses to decrypt any channels.
 
 ## How is this solved?
 
