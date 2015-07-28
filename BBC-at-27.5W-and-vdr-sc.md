@@ -48,8 +48,6 @@ Channel 4 London HD;BBC:11495:vC910M2O35S0:S27.5W:44100:6301=27:6302=eng,6306=NA
 ITV 1 Central West HD;BBC:11495:vC910M2O35S0:S27.5W:44100:6201=27:6202=eng,6206=NAR:6205:2600:17608:1:4096:0
 ````
 
-Other missing channels (radios) will be added soon!
-
 ## Adding the right key into SoftCam.Key
 
 Say you have the correct BISS key for a channel, how do you use it with vdr-plugin-sc? Assuming that the right key is ````0011223344556677````, then you need to add the following into SoftCam.Key:
@@ -71,3 +69,9 @@ X 2600 11495:v:S27.5W:17608 00112233445566770011223344556677
 
 * Yes, the BISS key is extended to double length by appending the key to itself.
 * Yes, the line must be repeated for every SID.
+
+## TODO
+
+* Add missing channels (esp. radios).
+* "TS" streams from vdr-streamdev-server not understood by VLC (expects valid PMT). "PES" streams work fine.
+* Solve issues with HD channels (VDR says "no useful data seen" even in "PES" streams). Could by caused by custom PMT's PID type being set to MPEG 2?
