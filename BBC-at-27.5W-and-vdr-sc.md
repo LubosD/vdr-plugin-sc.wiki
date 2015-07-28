@@ -1,4 +1,4 @@
-The patch in this repository allows you to use vdr-sc in conjunction with the BBC transponder at 27.5W.
+The changes in this repository allows you to use vdr-sc in conjunction with the BBC transponder at 27.5W.
 
 ## Why is this needed?
 
@@ -49,3 +49,25 @@ ITV 1 Central West HD;BBC:11495:vC910M2O35S0:S27.5W:44100:6201=27:6202=eng,6206=
 ````
 
 Other missing channels (radios) will be added soon!
+
+## Adding the right key into SoftCam.Key
+
+Say you have the correct BISS key for a channel, how do you use it with vdr-plugin-sc? Assuming that the right key is ````0011223344556677````, then you need to add the following into SoftCam.Key:
+
+````
+X 2600 11495:v:S27.5W:17540 00112233445566770011223344556677
+X 2600 11495:v:S27.5W:17472 00112233445566770011223344556677
+X 2600 11495:v:S27.5W:4164 00112233445566770011223344556677
+X 2600 11495:v:S27.5W:4287 00112233445566770011223344556677
+X 2600 11495:v:S27.5W:4352 00112233445566770011223344556677
+X 2600 11495:v:S27.5W:4288 00112233445566770011223344556677
+X 2600 11495:v:S27.5W:4544 00112233445566770011223344556677
+X 2600 11495:v:S27.5W:4608 00112233445566770011223344556677
+X 2600 11495:v:S27.5W:4672 00112233445566770011223344556677
+X 2600 11495:v:S27.5W:17920 00112233445566770011223344556677
+X 2600 11495:v:S27.5W:17664 00112233445566770011223344556677
+X 2600 11495:v:S27.5W:17608 00112233445566770011223344556677
+````
+
+* Yes, the BISS key is extended to double length by appending the key to itself.
+* Yes, the line must be repeated for every SID.
